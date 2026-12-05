@@ -1,6 +1,6 @@
 For any collector not on that host...
 
-...refer to the documentation at [https://github.com/AnalogJ/scrutiny/blob/master/docs/INSTALL_MANUAL.md#collector](https://github.com/AnalogJ/scrutiny/blob/master/docs/INSTALL_MANUAL.md#collector)
+...refer to the documentation at [https://github.com/Starosdev/scrutiny/blob/master/docs/INSTALL_MANUAL.md#collector](https://github.com/Starosdev/scrutiny/blob/master/docs/INSTALL_MANUAL.md#collector)
 
 ...change the `--api-endpoint`
 

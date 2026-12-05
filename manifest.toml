@@ -4,14 +4,14 @@ id = "scrutiny"
 name = "Scrutiny"
 description.en = "WebUI for smartd S.M.A.R.T monitoring"
 
-version = "0.10.0~ynh1"
+version = "1.80.6~ynh1"
 
 maintainers = ["ewilly"]
 
 [upstream]
 license = "MIT"
-admindoc = "https://github.com/AnalogJ/scrutiny/tree/master/docs"
-code = "https://github.com/AnalogJ/scrutiny"
+admindoc = "https://github.com/Starosdev/scrutiny/tree/master/docs"
+code = "https://github.com/Starosdev/scrutiny"
 fund = "https://paypal.me/analogj/usd10"
 
 [integration]
@@ -45,10 +45,10 @@ ram.runtime = "50M"
 		[resources.sources.main]
 		in_subdir = false
 		rename = "scrutiny-web-linux"
-		amd64.url = "https://github.com/AnalogJ/scrutiny/releases/download/v0.10.0/scrutiny-web-linux-amd64"
-		amd64.sha256 = "aef180aa5187f77567d670310a7574a90d09cbda19b72540134eb32cd66bcdb0"
-		arm64.url = "https://github.com/AnalogJ/scrutiny/releases/download/v0.10.0/scrutiny-web-linux-arm64"
-		arm64.sha256 = "e066b818c1239c98f71a2d6354ef967011421ae1ef6e5d0f1ade2d45306a68c8"
+		amd64.url = "https://github.com/Starosdev/scrutiny/releases/download/v1.80.6/scrutiny-web-linux-amd64"
+		amd64.sha256 = "818f35d1be037699dc13e4e0f823cc463c0d9874650806a8031c2b1677ef23c8"
+		arm64.url = "https://github.com/Starosdev/scrutiny/releases/download/v1.80.6/scrutiny-web-linux-arm64"
+		arm64.sha256 = "9e2f899f9274d479c1b698789825ffa391afa26929ec90b85bd657dffb6aed82"
 
 		autoupdate.strategy = "latest_github_release"
 		autoupdate.asset.amd64 = "^scrutiny-web-linux-amd64$"
@@ -57,10 +57,10 @@ ram.runtime = "50M"
 		[resources.sources.scrutiny-collector-metrics-linux]
 		in_subdir = false
 		rename = "scrutiny-collector-metrics-linux"
-		amd64.url = "https://github.com/AnalogJ/scrutiny/releases/download/v0.10.0/scrutiny-collector-metrics-linux-amd64"
-		amd64.sha256 = "d1d5180b10b2c183670c931c38ae149544627a0525640664b754d3a0fc48a5ad"
-		arm64.url = "https://github.com/AnalogJ/scrutiny/releases/download/v0.10.0/scrutiny-collector-metrics-linux-arm64"
-		arm64.sha256 = "8b50d2bdbe67860e6c65549a58ac00640a864ed8453b2d085d4d1a71112c48f2"
+		amd64.url = "https://github.com/Starosdev/scrutiny/releases/download/v1.80.6/scrutiny-collector-metrics-linux-amd64"
+		amd64.sha256 = "c4dd758c474e7d621477b16ce977784b644ce1a436b1140f760a652a7c62a130"
+		arm64.url = "https://github.com/Starosdev/scrutiny/releases/download/v1.80.6/scrutiny-collector-metrics-linux-arm64"
+		arm64.sha256 = "985df1d48f16cc92da5ee8c172da0d170ec8bf2cef2fde96a367738526d409bb"
 
 		autoupdate.strategy = "latest_github_release"
 		autoupdate.asset.amd64 = "^scrutiny-collector-metrics-linux-amd64$"
@@ -68,8 +68,8 @@ ram.runtime = "50M"
 
 		[resources.sources.scrutiny-web-frontend]
 		in_subdir = true
-		url = "https://github.com/AnalogJ/scrutiny/releases/download/v0.10.0/scrutiny-web-frontend.tar.gz"
-		sha256 = "344fe65088295f07d9edbc94f278dd4b09912c65a8b8958532f273c25b772a56"
+		url = "https://github.com/Starosdev/scrutiny/releases/download/v1.80.6/scrutiny-web-frontend.tar.gz"
+		sha256 = "17db4e03e25b14186f0175b876a06ace42a36fa167570c928f6f0f1315a0b9c9"
 
 		autoupdate.strategy = "latest_github_release"
 		autoupdate.asset = "^scrutiny-web-frontend.tar.gz$"
