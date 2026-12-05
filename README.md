@@ -10,7 +10,7 @@ It shall NOT be edited by hand.
 
 WebUI for smartd S.M.A.R.T monitoring
 
-[![Version: 0.10.0~ynh1](https://img.shields.io/badge/Version-0.10.0~ynh1-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/scrutiny/)
+[![Version: 1.80.6~ynh1](https://img.shields.io/badge/Version-1.80.6~ynh1-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/scrutiny/)
 
 <div align="center">
 <a href="https://apps.yunohost.org/app/scrutiny"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_more_info_on_the_appstore.svg"/></a>
@@ -25,7 +25,7 @@ WebUI for smartd S.M.A.R.T monitoring
 
 [![Automatic tests level](https://apps.yunohost.org/badge/cilevel/scrutiny)](https://ci-apps.yunohost.org/ci/apps/scrutiny/)
 
-🛠️ Upstream Scrutiny repository: <https://github.com/AnalogJ/scrutiny>
+🛠️ Upstream Scrutiny repository: <https://github.com/Starosdev/scrutiny>
 
 Pull request are welcome and should target the [`testing` branch](https://github.com/YunoHost-Apps/scrutiny_ynh/tree/testing).
 
